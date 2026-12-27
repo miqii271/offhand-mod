@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "offhandf",
+  "version": "1.0.0",
+  "name": "Offhand F",
+  "environment": "client",
+  "mixins": ["offhandf.mixins.json"],
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0" }
+}
